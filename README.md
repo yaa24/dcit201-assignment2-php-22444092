@@ -31,7 +31,30 @@ php q4-abstraction/index.php
 ### Terminal Output
 
 ```text
-[Paste the exact output from running php q1-encapsulation/index.php here]
+Student: Konadu Owusu-Mensah (ID: 22454092)
+
+--- Adding Valid Scores ---
+DCIT 201 (84.5): Added
+DCIT 203 (71.0): Added
+MATH 223 (58.0): Added
+
+--- Testing Rejected Scores ---
+Score above 100 (105): Rejected
+Duplicate course (DCIT 201): Rejected
+Bad format (dcit201): Rejected
+
+--- Summary & Grades ---
+Courses Count: 3
+Average Score: 71.17
+Grade for DCIT 201: A
+Grade for MATH 223: D+
+Grade for unregistered course (PHYS 101): N/A
+
+--- Testing Encapsulation & Errors ---
+Empty name error caught: ERROR!!! Student name must be filled.
+Private property error caught: Cannot access private property StudentRecord::$scores
+Readonly property error caught: Cannot modify readonly property StudentRecord::$studentId
+
 ```
 
 ### README Questions
