@@ -114,7 +114,7 @@ PS C:\Users\nanay\OneDrive\Documents\DCIT201\DCIT201 ASSIGNMENT\dcit201-assignme
 
 ```
 
-
+### README Questions
 
 * How checkout() gives a different result for each object although its code never changes: The checkout() function accepts any object that follows the PaymentMethod interface and uses $method->getName() and $method->getFee($amount) to obtain the payment details. PHP automatically calls the methods belonging to the specific object provided. This is an example of polymorphism, allowing different payment methods to produce their own names and fees without changing the original function.
 
@@ -127,13 +127,38 @@ What you would need to add, and what you would not need to change, to support a 
 ### Terminal Output
 
 ```text
-[Paste output after completing Q4]
+--- CSV Export ---
+Student ID,Name,Score,Grade
+22444092,Nana Yaa Atakora,88.5,A
+22451018,Nhyira Osei,50,D
+22463304,Kwame Mensah,68.5,C+
+22470912,Sofia Appiah,90,A
+Total records: 4, Generated on 2027-12-29
+
+Saved CSV to: output/dcit201_scores.csv
+
+--- Markdown Export ---
+# DCIT 201 Lab Scores
+
+| Student ID | Name | Score | Grade |
+| --- | --- | --- | --- |
+| 22444092 | Nana Yaa Atakora | 88.5 | A |
+| 22451018 | Nhyira Osei | 50 | D |
+| 22463304 | Kwame Mensah | 68.5 | C+ |
+| 22470912 | Sofia Appiah | 90 | A |
+
+Total records: 4 | Generated on 2027-01-27
+
+Saved Markdown to: output/dcit201_scores.md
+
+--- Testing Abstract Class Instantiation ---
+Abstract class error caught: Cannot instantiate abstract class ReportExporter
 ```
 
-### README Questions
 
-* [To be completed after Q4]
 
+* • Why export() is final while formatHeader() and formatRow() are abstract: Making export() final locks the main export sequence of header, rows, and footer so subclasses cannot modify the workflow. This ensures formatHeader() and formatRow() abstract forces each subclass to provide its own formatting rules for CSV or Markdown.
+• Comparing the roles of the interface, the abstract class, and the trait: The Exportable interface defines the required public methods, export() and getFileExtension(), for outside code like saveReport(). The ReportExporter abstract class implements this interface while holding shared properties and the fixed export() workflow. Finally, the Timestampable trait provides the reusable stamp() helper method without needing extra inheritance.
 ---
 
 ## AI Tool Usage Statement
