@@ -99,12 +99,26 @@ Parent of ElectronicItem: Product
 ### Terminal Output
 
 ```text
-[Paste output after completing Q3]
+--- Processing GHS 200.00 Checkouts ---
+Method: MTN Mobile Money (0202345676) | Amount: GHS 200.00 | Fee: GHS 2.00 | Total: GHS 202.00
+Method: Card ending in 0366 | Amount: GHS 200.00 | Fee: GHS 5.00 | Total: GHS 205.00
+Method: Cash Payment | Amount: GHS 200.00 | Fee: GHS 0.00 | Total: GHS 200.00
+Method: NIB Bank Bank Transfer | Amount: GHS 200.00 | Fee: GHS 3.50 | Total: GHS 203.50
+
+Total of all fees: GHS 10.50
+
+--- Testing Invalid Mobile Money Number ---
+Error caught: ERROR!!! Mobile money number entered must be 10 digits starting with 0.
+PS C:\Users\nanay\OneDrive\Documents\DCIT201\DCIT201 ASSIGNMENT\dcit201-assignment2-php-22444092> 
+
+
 ```
 
-### README Questions
 
-* [To be completed after Q3]
+
+* How checkout() gives a different result for each object although its code never changes: The checkout() function accepts any object that follows the PaymentMethod interface and uses $method->getName() and $method->getFee($amount) to obtain the payment details. PHP automatically calls the methods belonging to the specific object provided. This is an example of polymorphism, allowing different payment methods to produce their own names and fees without changing the original function.
+
+What you would need to add, and what you would not need to change, to support a new payment type such as a gift voucher: A new GiftVoucher class would need to be created to implement the PaymentMethod interface, with its own definitions of getName() and getFee(). An instance of this class would also be included in the test. There would be no need to change the existing interface, other payment classes, or the checkout() function.
 
 ---
 
