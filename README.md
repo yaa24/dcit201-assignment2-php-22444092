@@ -2,7 +2,7 @@
 
 * **Name:** NANA YAA BOADIWAA ATAKORA
 * **Student ID:** 22444092
-* **Public Repository:** https://github.com
+* **Public Repository:** https://github.com/yaa24/dcit201-assignment2-php-22444092
 
 ---
 
@@ -69,12 +69,28 @@ Readonly property error caught: Cannot modify readonly property StudentRecord::$
 ### Terminal Output
 
 ```text
-[Paste output after completing Q2]
+Greek yoghurt (F-101) - GHS 95.00 | Expires: 2026-10-15
+Quaker oats (F-001) - GHS 50.00 | Expires: 2027-08-30
+Ninja Blender (E-101) - GHS 600.00 | Warranty: 15 months
+iPhone 18 pro (S-109) - GHS 35,000.00 | Warranty: 19 months | Storage: 250GB
+
+Is F-101 expired? Yes
+Is F-001 expired? No
+
+Phone after 10% discount:
+iPhone 18 pro (S-109) - GHS 31,500.00 | Warranty: 19 months | Storage: 250GB
+
+Is SmartPhone an instance of Product? Yes
+Parent of SmartPhone: ElectronicItem
+Parent of ElectronicItem: Product
+
 ```
 
 ### README Questions
 
-* [To be completed after Q2]
+* • Why $price and $name are protected while $sku is private: Using protected for $name and $price allows subclasses such as FoodItem and ElectronicItem to access these properties when needed while keeping them unavailable to unrelated external code. However, declaring $sku as private prevents both subclasses and external code from modifying the product's unique stock code, limiting retrieval of its value strictly to the getSku() method.
+
+• Exact error when trying to override final method getSku(): Attempting to redeclare getSku() inside FoodItem produces the following fatal error: PHP Fatal error: Cannot override final method Product::getSku() in C:\Users\nanay\OneDrive\Documents\DCIT201\DCIT201 ASSIGNMENT\dcit201-assignment2-php-22444092\q2-inheritance\FoodItem.php on line 20.
 
 ---
 
